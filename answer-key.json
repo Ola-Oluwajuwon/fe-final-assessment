@@ -122,7 +122,7 @@
       "correctAnswer": "a",
       "topic": "VS Code",
       "difficulty": "easy",
-      "explanation": "Ctrl+Shift+P opens the Command Palette in VS Code"
+      "explanation": "Ctrl+J opens the Terminal in VS Code"
     },
     {
       "questionNumber": 17,
