@@ -101,6 +101,20 @@ document.querySelectorAll(".question").forEach((question, index) => {
 // Initialize progress on page load
 updateProgress();
 
+// Fixed progress bar on scroll
+const progressContainer = document.querySelector(".progress-container");
+const header = document.querySelector(".header");
+
+window.addEventListener("scroll", function () {
+  const headerBottom = header.offsetTop + header.offsetHeight;
+
+  if (window.pageYOffset > headerBottom) {
+    progressContainer.classList.add("fixed");
+  } else {
+    progressContainer.classList.remove("fixed");
+  }
+});
+
 // Optional: Add keyboard navigation
 document.addEventListener("keydown", function (e) {
   // Press Enter on focused radio button to select
