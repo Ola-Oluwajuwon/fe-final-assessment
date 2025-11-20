@@ -34,7 +34,7 @@
 
       <form
         id="assessmentForm"
-        action="https://formspree.io/f/mdkdzbwv"
+        action="https://formspree.io/f/mdkbpkar"
         method="POST"
       >
         <!-- Question 1 -->
@@ -1719,12 +1719,16 @@
         <button type="submit" id="submitBtn" disabled>Submit Assessment</button>
       </form>
 
-      <div id="successMessage" class="success-message">
-        <h2>🎉 Assessment Submitted Successfully!</h2>
-        <p>
-          Thank you for completing the assessment. Your answers have been
-          recorded.
-        </p>
+      <!-- Success Modal -->
+      <div id="successModal" class="modal">
+        <div class="modal-content">
+          <h2>🎉 Assessment Submitted Successfully!</h2>
+          <p class="submission-note">
+            Thank you for completing the assessment. Your answers have been
+            submitted and will be reviewed by your instructor.
+          </p>
+          <button id="closeModalBtn" class="close-modal-btn">Close</button>
+        </div>
       </div>
     </div>
 
