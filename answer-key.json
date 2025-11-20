@@ -1,0 +1,730 @@
+{
+  "assessment": {
+    "title": "Frontend Development Final Assessment",
+    "totalQuestions": 100,
+    "topics": {
+      "git_github": 10,
+      "react_vite": 15,
+      "css": 20,
+      "html": 20,
+      "javascript": 30,
+      "vscode_internet": 5
+    }
+  },
+  "answers": [
+    {
+      "questionNumber": 1,
+      "correctAnswer": "b",
+      "topic": "Git & GitHub",
+      "difficulty": "easy",
+      "explanation": "git init initializes a new Git repository in the current directory"
+    },
+    {
+      "questionNumber": 2,
+      "correctAnswer": "b",
+      "topic": "React.js",
+      "difficulty": "easy",
+      "explanation": "useState is the React hook for managing component state"
+    },
+    {
+      "questionNumber": 3,
+      "correctAnswer": "a",
+      "topic": "CSS",
+      "difficulty": "easy",
+      "explanation": "z-index controls the stacking order of positioned elements"
+    },
+    {
+      "questionNumber": 4,
+      "correctAnswer": "c",
+      "topic": "HTML",
+      "difficulty": "easy",
+      "explanation": "<!DOCTYPE html> is the correct HTML5 doctype declaration"
+    },
+    {
+      "questionNumber": 5,
+      "correctAnswer": "b",
+      "topic": "JavaScript",
+      "difficulty": "easy",
+      "explanation": "push() adds elements to the end of an array"
+    },
+    {
+      "questionNumber": 6,
+      "correctAnswer": "b",
+      "topic": "Vite",
+      "difficulty": "easy",
+      "explanation": "npm run dev starts the Vite development server"
+    },
+    {
+      "questionNumber": 7,
+      "correctAnswer": "b",
+      "topic": "Git & GitHub",
+      "difficulty": "easy",
+      "explanation": "git log displays the commit history"
+    },
+    {
+      "questionNumber": 8,
+      "correctAnswer": "b",
+      "topic": "CSS",
+      "difficulty": "medium",
+      "explanation": "inline-block allows width and height while behaving like inline element"
+    },
+    {
+      "questionNumber": 9,
+      "correctAnswer": "b",
+      "topic": "HTML",
+      "difficulty": "easy",
+      "explanation": "<h1> defines the largest heading"
+    },
+    {
+      "questionNumber": 10,
+      "correctAnswer": "b",
+      "topic": "JavaScript",
+      "difficulty": "medium",
+      "explanation": "typeof returns 'object' for arrays in JavaScript"
+    },
+    {
+      "questionNumber": 11,
+      "correctAnswer": "a",
+      "topic": "React.js",
+      "difficulty": "easy",
+      "explanation": "Props are properties passed from parent to child components"
+    },
+    {
+      "questionNumber": 12,
+      "correctAnswer": "a",
+      "topic": "Git & GitHub",
+      "difficulty": "easy",
+      "explanation": "git add . stages all changes in the current directory"
+    },
+    {
+      "questionNumber": 13,
+      "correctAnswer": "c",
+      "topic": "CSS",
+      "difficulty": "easy",
+      "explanation": "color property changes text color"
+    },
+    {
+      "questionNumber": 14,
+      "correctAnswer": "b",
+      "topic": "HTML",
+      "difficulty": "easy",
+      "explanation": "alt attribute provides alternate text for images"
+    },
+    {
+      "questionNumber": 15,
+      "correctAnswer": "d",
+      "topic": "JavaScript",
+      "difficulty": "easy",
+      "explanation": "Both let and const declare block-scoped variables"
+    },
+    {
+      "questionNumber": 16,
+      "correctAnswer": "a",
+      "topic": "VS Code",
+      "difficulty": "easy",
+      "explanation": "Ctrl+Shift+P opens the Command Palette in VS Code"
+    },
+    {
+      "questionNumber": 17,
+      "correctAnswer": "b",
+      "topic": "Vite",
+      "difficulty": "easy",
+      "explanation": "src/main.jsx is the typical entry point in Vite React projects"
+    },
+    {
+      "questionNumber": 18,
+      "correctAnswer": "a",
+      "topic": "Git & GitHub",
+      "difficulty": "easy",
+      "explanation": "git branch <name> creates a new branch"
+    },
+    {
+      "questionNumber": 19,
+      "correctAnswer": "b",
+      "topic": "CSS",
+      "difficulty": "easy",
+      "explanation": "padding creates space between border and content"
+    },
+    {
+      "questionNumber": 20,
+      "correctAnswer": "b",
+      "topic": "HTML",
+      "difficulty": "easy",
+      "explanation": "<a> element defines hyperlinks"
+    },
+    {
+      "questionNumber": 21,
+      "correctAnswer": "a",
+      "topic": "JavaScript",
+      "difficulty": "easy",
+      "explanation": "JSON stands for JavaScript Object Notation"
+    },
+    {
+      "questionNumber": 22,
+      "correctAnswer": "b",
+      "topic": "React.js",
+      "difficulty": "easy",
+      "explanation": "useEffect is used for side effects in React"
+    },
+    {
+      "questionNumber": 23,
+      "correctAnswer": "a",
+      "topic": "Internet",
+      "difficulty": "easy",
+      "explanation": "HTTP stands for HyperText Transfer Protocol"
+    },
+    {
+      "questionNumber": 24,
+      "correctAnswer": "b",
+      "topic": "CSS",
+      "difficulty": "medium",
+      "explanation": "rem is relative to the root element's font-size"
+    },
+    {
+      "questionNumber": 25,
+      "correctAnswer": "b",
+      "topic": "HTML",
+      "difficulty": "easy",
+      "explanation": "<ul> defines an unordered list"
+    },
+    {
+      "questionNumber": 26,
+      "correctAnswer": "b",
+      "topic": "JavaScript",
+      "difficulty": "easy",
+      "explanation": "toLowerCase() converts strings to lowercase"
+    },
+    {
+      "questionNumber": 27,
+      "correctAnswer": "a",
+      "topic": "Git & GitHub",
+      "difficulty": "easy",
+      "explanation": "git commit -m 'message' commits changes with a message"
+    },
+    {
+      "questionNumber": 28,
+      "correctAnswer": "b",
+      "topic": "React.js",
+      "difficulty": "easy",
+      "explanation": "JSX is JavaScript XML, a syntax extension for JavaScript"
+    },
+    {
+      "questionNumber": 29,
+      "correctAnswer": "b",
+      "topic": "CSS",
+      "difficulty": "easy",
+      "explanation": "font-weight property makes text bold"
+    },
+    {
+      "questionNumber": 30,
+      "correctAnswer": "b",
+      "topic": "HTML",
+      "difficulty": "easy",
+      "explanation": "<br> creates a line break"
+    },
+    {
+      "questionNumber": 31,
+      "correctAnswer": "b",
+      "topic": "JavaScript",
+      "difficulty": "medium",
+      "explanation": "=== checks both value and type equality (strict equality)"
+    },
+    {
+      "questionNumber": 32,
+      "correctAnswer": "b",
+      "topic": "Vite",
+      "difficulty": "medium",
+      "explanation": "Vite provides faster development server and build times"
+    },
+    {
+      "questionNumber": 33,
+      "correctAnswer": "b",
+      "topic": "Git & GitHub",
+      "difficulty": "easy",
+      "explanation": "git status shows the current repository status"
+    },
+    {
+      "questionNumber": 34,
+      "correctAnswer": "b",
+      "topic": "CSS",
+      "difficulty": "easy",
+      "explanation": "font-size controls text size"
+    },
+    {
+      "questionNumber": 35,
+      "correctAnswer": "b",
+      "topic": "HTML",
+      "difficulty": "easy",
+      "explanation": "required attribute makes an input field mandatory"
+    },
+    {
+      "questionNumber": 36,
+      "correctAnswer": "b",
+      "topic": "JavaScript",
+      "difficulty": "easy",
+      "explanation": "pop() removes the last element from an array"
+    },
+    {
+      "questionNumber": 37,
+      "correctAnswer": "b",
+      "topic": "React.js",
+      "difficulty": "easy",
+      "explanation": "Components are reusable pieces of UI in React"
+    },
+    {
+      "questionNumber": 38,
+      "correctAnswer": "b",
+      "topic": "CSS",
+      "difficulty": "easy",
+      "explanation": "CSS stands for Cascading Style Sheets"
+    },
+    {
+      "questionNumber": 39,
+      "correctAnswer": "b",
+      "topic": "HTML",
+      "difficulty": "easy",
+      "explanation": "<body> defines the document body"
+    },
+    {
+      "questionNumber": 40,
+      "correctAnswer": "b",
+      "topic": "JavaScript",
+      "difficulty": "medium",
+      "explanation": "'this' refers to the object that owns the code being executed"
+    },
+    {
+      "questionNumber": 41,
+      "correctAnswer": "a",
+      "topic": "Git & GitHub",
+      "difficulty": "easy",
+      "explanation": "git push uploads commits to a remote repository"
+    },
+    {
+      "questionNumber": 42,
+      "correctAnswer": "b",
+      "topic": "React.js",
+      "difficulty": "medium",
+      "explanation": "Virtual DOM is a lightweight copy of the actual DOM"
+    },
+    {
+      "questionNumber": 43,
+      "correctAnswer": "b",
+      "topic": "CSS",
+      "difficulty": "easy",
+      "explanation": "display: flex creates flexible layouts using Flexbox"
+    },
+    {
+      "questionNumber": 44,
+      "correctAnswer": "b",
+      "topic": "HTML",
+      "difficulty": "easy",
+      "explanation": "<script> embeds JavaScript in HTML"
+    },
+    {
+      "questionNumber": 45,
+      "correctAnswer": "b",
+      "topic": "JavaScript",
+      "difficulty": "easy",
+      "explanation": "getElementById() finds elements by their ID"
+    },
+    {
+      "questionNumber": 46,
+      "correctAnswer": "b",
+      "topic": "VS Code",
+      "difficulty": "easy",
+      "explanation": "Alt+Click enables multi-cursor editing in VS Code"
+    },
+    {
+      "questionNumber": 47,
+      "correctAnswer": "b",
+      "topic": "Internet",
+      "difficulty": "easy",
+      "explanation": "npm install installs dependencies from package.json"
+    },
+    {
+      "questionNumber": 48,
+      "correctAnswer": "b",
+      "topic": "Git & GitHub",
+      "difficulty": "easy",
+      "explanation": "git pull downloads code and changes from a remote repository"
+    },
+    {
+      "questionNumber": 49,
+      "correctAnswer": "a",
+      "topic": "CSS",
+      "difficulty": "easy",
+      "explanation": "margin sets space outside an element's border"
+    },
+    {
+      "questionNumber": 50,
+      "correctAnswer": "b",
+      "topic": "HTML",
+      "difficulty": "easy",
+      "explanation": "<p> creates a paragraph element"
+    },
+    {
+      "questionNumber": 51,
+      "correctAnswer": "a",
+      "topic": "JavaScript",
+      "difficulty": "easy",
+      "explanation": "JSON.parse() converts JSON strings to objects"
+    },
+    {
+      "questionNumber": 52,
+      "correctAnswer": "b",
+      "topic": "Vite",
+      "difficulty": "medium",
+      "explanation": "vite.config.js configures the Vite build process"
+    },
+    {
+      "questionNumber": 53,
+      "correctAnswer": "b",
+      "topic": "Git & GitHub",
+      "difficulty": "easy",
+      "explanation": "git clone <url> clones a repository from GitHub"
+    },
+    {
+      "questionNumber": 54,
+      "correctAnswer": "b",
+      "topic": "CSS",
+      "difficulty": "easy",
+      "explanation": "text-align: center centers text horizontally"
+    },
+    {
+      "questionNumber": 55,
+      "correctAnswer": "b",
+      "topic": "HTML",
+      "difficulty": "easy",
+      "explanation": "<button> creates a button element"
+    },
+    {
+      "questionNumber": 56,
+      "correctAnswer": "b",
+      "topic": "JavaScript",
+      "difficulty": "easy",
+      "explanation": "forEach() iterates over array elements"
+    },
+    {
+      "questionNumber": 57,
+      "correctAnswer": "b",
+      "topic": "React.js",
+      "difficulty": "easy",
+      "explanation": "State is data managed within a component that can change"
+    },
+    {
+      "questionNumber": 58,
+      "correctAnswer": "b",
+      "topic": "CSS",
+      "difficulty": "easy",
+      "explanation": ".classname selects elements by class name"
+    },
+    {
+      "questionNumber": 59,
+      "correctAnswer": "a",
+      "topic": "HTML",
+      "difficulty": "easy",
+      "explanation": "<meta> defines metadata about the document"
+    },
+    {
+      "questionNumber": 60,
+      "correctAnswer": "b",
+      "topic": "JavaScript",
+      "difficulty": "medium",
+      "explanation": "async declares an asynchronous function that returns a Promise"
+    },
+    {
+      "questionNumber": 61,
+      "correctAnswer": "b",
+      "topic": "Git & GitHub",
+      "difficulty": "medium",
+      "explanation": "git merge combines changes from different branches"
+    },
+    {
+      "questionNumber": 62,
+      "correctAnswer": "b",
+      "topic": "React.js",
+      "difficulty": "medium",
+      "explanation": "Key prop helps React identify changed items in lists"
+    },
+    {
+      "questionNumber": 63,
+      "correctAnswer": "b",
+      "topic": "CSS",
+      "difficulty": "easy",
+      "explanation": "display: none hides an element"
+    },
+    {
+      "questionNumber": 64,
+      "correctAnswer": "b",
+      "topic": "HTML",
+      "difficulty": "easy",
+      "explanation": "<div> defines a division or section"
+    },
+    {
+      "questionNumber": 65,
+      "correctAnswer": "b",
+      "topic": "JavaScript",
+      "difficulty": "easy",
+      "explanation": "filter() creates a new array with filtered elements"
+    },
+    {
+      "questionNumber": 66,
+      "correctAnswer": "b",
+      "topic": "React.js",
+      "difficulty": "medium",
+      "explanation": "React Router enables navigation between pages"
+    },
+    {
+      "questionNumber": 67,
+      "correctAnswer": "a",
+      "topic": "Git & GitHub",
+      "difficulty": "easy",
+      "explanation": "git switch <branch> switches to a different branch"
+    },
+    {
+      "questionNumber": 68,
+      "correctAnswer": "b",
+      "topic": "CSS",
+      "difficulty": "easy",
+      "explanation": "border-radius creates rounded corners"
+    },
+    {
+      "questionNumber": 69,
+      "correctAnswer": "b",
+      "topic": "HTML",
+      "difficulty": "easy",
+      "explanation": "style attribute is used for inline styling"
+    },
+    {
+      "questionNumber": 70,
+      "correctAnswer": "b",
+      "topic": "JavaScript",
+      "difficulty": "easy",
+      "explanation": "JSON.stringify() converts objects to JSON strings"
+    },
+    {
+      "questionNumber": 71,
+      "correctAnswer": "a",
+      "topic": "Vite",
+      "difficulty": "easy",
+      "explanation": "npm run build builds the Vite project for production"
+    },
+    {
+      "questionNumber": 72,
+      "correctAnswer": "b",
+      "topic": "Git & GitHub",
+      "difficulty": "medium",
+      "explanation": "Pull request is a request to merge changes into another branch"
+    },
+    {
+      "questionNumber": 73,
+      "correctAnswer": "b",
+      "topic": "CSS",
+      "difficulty": "easy",
+      "explanation": "background-color changes the background color"
+    },
+    {
+      "questionNumber": 74,
+      "correctAnswer": "b",
+      "topic": "HTML",
+      "difficulty": "easy",
+      "explanation": "<input> creates an input field"
+    },
+    {
+      "questionNumber": 75,
+      "correctAnswer": "b",
+      "topic": "JavaScript",
+      "difficulty": "easy",
+      "explanation": "unshift() adds elements to the beginning of an array"
+    },
+    {
+      "questionNumber": 76,
+      "correctAnswer": "b",
+      "topic": "React.js",
+      "difficulty": "medium",
+      "explanation": "Hooks let you use state and React features in function components"
+    },
+    {
+      "questionNumber": 77,
+      "correctAnswer": "b",
+      "topic": "CSS",
+      "difficulty": "easy",
+      "explanation": "width property sets the width of an element"
+    },
+    {
+      "questionNumber": 78,
+      "correctAnswer": "b",
+      "topic": "HTML",
+      "difficulty": "easy",
+      "explanation": "<form> defines a form"
+    },
+    {
+      "questionNumber": 79,
+      "correctAnswer": "b",
+      "topic": "JavaScript",
+      "difficulty": "medium",
+      "explanation": "await waits for a Promise to resolve"
+    },
+    {
+      "questionNumber": 80,
+      "correctAnswer": "b",
+      "topic": "Git & GitHub",
+      "difficulty": "easy",
+      "explanation": "git commit saves changes with a message"
+    },
+    {
+      "questionNumber": 81,
+      "correctAnswer": "b",
+      "topic": "React.js",
+      "difficulty": "easy",
+      "explanation": ".jsx or .js are commonly used file extensions for React components"
+    },
+    {
+      "questionNumber": 82,
+      "correctAnswer": "b",
+      "topic": "CSS",
+      "difficulty": "easy",
+      "explanation": "opacity controls element transparency"
+    },
+    {
+      "questionNumber": 83,
+      "correctAnswer": "b",
+      "topic": "HTML",
+      "difficulty": "easy",
+      "explanation": "<select> creates a dropdown list"
+    },
+    {
+      "questionNumber": 84,
+      "correctAnswer": "b",
+      "topic": "JavaScript",
+      "difficulty": "easy",
+      "explanation": "map() transforms each element in an array"
+    },
+    {
+      "questionNumber": 85,
+      "correctAnswer": "b",
+      "topic": "Vite",
+      "difficulty": "easy",
+      "explanation": "npm create vite@latest creates a new Vite project"
+    },
+    {
+      "questionNumber": 86,
+      "correctAnswer": "b",
+      "topic": "Git & GitHub",
+      "difficulty": "easy",
+      "explanation": "Fork creates a copy of a repository in your account"
+    },
+    {
+      "questionNumber": 87,
+      "correctAnswer": "b",
+      "topic": "CSS",
+      "difficulty": "easy",
+      "explanation": "display: grid creates a grid layout"
+    },
+    {
+      "questionNumber": 88,
+      "correctAnswer": "b",
+      "topic": "HTML",
+      "difficulty": "easy",
+      "explanation": "charset attribute specifies character encoding"
+    },
+    {
+      "questionNumber": 89,
+      "correctAnswer": "b",
+      "topic": "JavaScript",
+      "difficulty": "medium",
+      "explanation": "Default parameters are available in ES6+"
+    },
+    {
+      "questionNumber": 90,
+      "correctAnswer": "b",
+      "topic": "Git & GitHub",
+      "difficulty": "easy",
+      "explanation": ".gitignore specifies files Git should ignore"
+    },
+    {
+      "questionNumber": 91,
+      "correctAnswer": "b",
+      "topic": "React.js",
+      "difficulty": "medium",
+      "explanation": "Prop drilling is passing props through multiple component layers"
+    },
+    {
+      "questionNumber": 92,
+      "correctAnswer": "b",
+      "topic": "CSS",
+      "difficulty": "easy",
+      "explanation": "text-shadow adds shadow to text"
+    },
+    {
+      "questionNumber": 93,
+      "correctAnswer": "b",
+      "topic": "HTML",
+      "difficulty": "easy",
+      "explanation": "<nav> defines navigation links"
+    },
+    {
+      "questionNumber": 94,
+      "correctAnswer": "b",
+      "topic": "JavaScript",
+      "difficulty": "easy",
+      "explanation": "includes() checks if an array includes a value"
+    },
+    {
+      "questionNumber": 95,
+      "correctAnswer": "b",
+      "topic": "Internet",
+      "difficulty": "easy",
+      "explanation": "npm stands for Node Package Manager"
+    },
+    {
+      "questionNumber": 96,
+      "correctAnswer": "b",
+      "topic": "Git & GitHub",
+      "difficulty": "hard",
+      "explanation": "git reset --soft HEAD~1 undoes last commit keeping changes"
+    },
+    {
+      "questionNumber": 97,
+      "correctAnswer": "b",
+      "topic": "CSS",
+      "difficulty": "easy",
+      "explanation": "transition property creates smooth transitions"
+    },
+    {
+      "questionNumber": 98,
+      "correctAnswer": "b",
+      "topic": "HTML",
+      "difficulty": "easy",
+      "explanation": "<em> defines emphasized text"
+    },
+    {
+      "questionNumber": 99,
+      "correctAnswer": "b",
+      "topic": "JavaScript",
+      "difficulty": "easy",
+      "explanation": "shift() removes the first element from an array"
+    },
+    {
+      "questionNumber": 100,
+      "correctAnswer": "b",
+      "topic": "React.js",
+      "difficulty": "easy",
+      "explanation": "Use the setState function to update state in React"
+    }
+  ],
+  "scoring": {
+    "totalPoints": 100,
+    "passingScore": 70,
+    "difficultyWeights": {
+      "easy": 1,
+      "medium": 1,
+      "hard": 1
+    }
+  },
+  "statistics": {
+    "easyQuestions": 76,
+    "mediumQuestions": 23,
+    "hardQuestions": 1
+  }
+}

@@ -1,0 +1,1733 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Frontend Development Final Assessment</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <h1>Frontend Development Final Assessment</h1>
+        <p class="subtitle">Comprehensive Evaluation: 100 Questions</p>
+        <div class="instructions">
+          <h3>Instructions:</h3>
+          <ul>
+            <li>Answer all 100 questions to submit the assessment</li>
+            <li>
+              Topics covered: Git & GitHub, React.js + Vite, CSS, HTML,
+              JavaScript, VS Code & Internet
+            </li>
+            <li>Select one answer per question</li>
+            <li>Progress is tracked automatically</li>
+            <li>Review your answers before submitting</li>
+          </ul>
+        </div>
+        <div class="progress-container">
+          <div class="progress-bar" id="progressBar"></div>
+          <span class="progress-text" id="progressText"
+            >0/100 Questions Answered</span
+          >
+        </div>
+      </header>
+
+      <form
+        id="assessmentForm"
+        action="https://formspree.io/f/mdkdzbwv"
+        method="POST"
+      >
+        <!-- Question 1 -->
+        <fieldset class="question">
+          <legend>1. What command initializes a new Git repository?</legend>
+          <label
+            ><input type="radio" name="q1" value="a" required /> git
+            start</label
+          >
+          <label><input type="radio" name="q1" value="b" /> git init</label>
+          <label><input type="radio" name="q1" value="c" /> git create</label>
+          <label><input type="radio" name="q1" value="d" /> git new</label>
+        </fieldset>
+
+        <!-- Question 2 -->
+        <fieldset class="question">
+          <legend>
+            2. In React, what hook is used to manage component state?
+          </legend>
+          <label
+            ><input type="radio" name="q2" value="a" required />
+            useEffect</label
+          >
+          <label><input type="radio" name="q2" value="b" /> useState</label>
+          <label><input type="radio" name="q2" value="c" /> useContext</label>
+          <label><input type="radio" name="q2" value="d" /> useReducer</label>
+        </fieldset>
+
+        <!-- Question 3 -->
+        <fieldset class="question">
+          <legend>
+            3. Which CSS property controls the stacking order of elements?
+          </legend>
+          <label
+            ><input type="radio" name="q3" value="a" required /> z-index</label
+          >
+          <label><input type="radio" name="q3" value="b" /> stack-order</label>
+          <label><input type="radio" name="q3" value="c" /> layer</label>
+          <label
+            ><input type="radio" name="q3" value="d" /> position-index</label
+          >
+        </fieldset>
+
+        <!-- Question 4 -->
+        <fieldset class="question">
+          <legend>4. What is the correct HTML5 doctype declaration?</legend>
+          <label
+            ><input type="radio" name="q4" value="a" required /> &lt;!DOCTYPE
+            html5&gt;</label
+          >
+          <label
+            ><input type="radio" name="q4" value="b" /> &lt;!DOCTYPE HTML
+            PUBLIC&gt;</label
+          >
+          <label
+            ><input type="radio" name="q4" value="c" /> &lt;!DOCTYPE
+            html&gt;</label
+          >
+          <label
+            ><input type="radio" name="q4" value="d" /> &lt;!DOCTYPE&gt;</label
+          >
+        </fieldset>
+
+        <!-- Question 5 -->
+        <fieldset class="question">
+          <legend>
+            5. Which JavaScript method adds an element to the end of an array?
+          </legend>
+          <label
+            ><input type="radio" name="q5" value="a" required /> append()</label
+          >
+          <label><input type="radio" name="q5" value="b" /> push()</label>
+          <label><input type="radio" name="q5" value="c" /> add()</label>
+          <label><input type="radio" name="q5" value="d" /> insert()</label>
+        </fieldset>
+
+        <!-- Question 6 -->
+        <fieldset class="question">
+          <legend>
+            6. What does "npm run dev" typically do in a Vite project?
+          </legend>
+          <label
+            ><input type="radio" name="q6" value="a" required /> Builds for
+            production</label
+          >
+          <label
+            ><input type="radio" name="q6" value="b" /> Starts the development
+            server</label
+          >
+          <label><input type="radio" name="q6" value="c" /> Runs tests</label>
+          <label
+            ><input type="radio" name="q6" value="d" /> Installs
+            dependencies</label
+          >
+        </fieldset>
+
+        <!-- Question 7 -->
+        <fieldset class="question">
+          <legend>7. Which Git command shows the commit history?</legend>
+          <label
+            ><input type="radio" name="q7" value="a" required /> git
+            history</label
+          >
+          <label><input type="radio" name="q7" value="b" /> git log</label>
+          <label><input type="radio" name="q7" value="c" /> git commits</label>
+          <label><input type="radio" name="q7" value="d" /> git show</label>
+        </fieldset>
+
+        <!-- Question 8 -->
+        <fieldset class="question">
+          <legend>
+            8. What CSS display value makes an element behave like an inline
+            element but allows width and height?
+          </legend>
+          <label
+            ><input type="radio" name="q8" value="a" required />
+            inline-flex</label
+          >
+          <label><input type="radio" name="q8" value="b" /> inline-block</label>
+          <label><input type="radio" name="q8" value="c" /> flex</label>
+          <label><input type="radio" name="q8" value="d" /> block</label>
+        </fieldset>
+
+        <!-- Question 9 -->
+        <fieldset class="question">
+          <legend>
+            9. Which HTML element is used for the largest heading?
+          </legend>
+          <label
+            ><input type="radio" name="q9" value="a" required />
+            &lt;heading&gt;</label
+          >
+          <label><input type="radio" name="q9" value="b" /> &lt;h1&gt;</label>
+          <label><input type="radio" name="q9" value="c" /> &lt;h6&gt;</label>
+          <label
+            ><input type="radio" name="q9" value="d" /> &lt;header&gt;</label
+          >
+        </fieldset>
+
+        <!-- Question 10 -->
+        <fieldset class="question">
+          <legend>
+            10. What does the JavaScript "typeof" operator return for an array?
+          </legend>
+          <label
+            ><input type="radio" name="q10" value="a" required /> "array"</label
+          >
+          <label><input type="radio" name="q10" value="b" /> "object"</label>
+          <label><input type="radio" name="q10" value="c" /> "list"</label>
+          <label
+            ><input type="radio" name="q10" value="d" /> "collection"</label
+          >
+        </fieldset>
+
+        <!-- Question 11 -->
+        <fieldset class="question">
+          <legend>11. In React, what are props?</legend>
+          <label
+            ><input type="radio" name="q11" value="a" required /> Properties
+            passed from parent to child components</label
+          >
+          <label
+            ><input type="radio" name="q11" value="b" /> State management
+            functions</label
+          >
+          <label
+            ><input type="radio" name="q11" value="c" /> CSS styling
+            objects</label
+          >
+          <label
+            ><input type="radio" name="q11" value="d" /> Event handlers</label
+          >
+        </fieldset>
+
+        <!-- Question 12 -->
+        <fieldset class="question">
+          <legend>12. What command stages all changes in Git?</legend>
+          <label
+            ><input type="radio" name="q12" value="a" required /> git add
+            .</label
+          >
+          <label
+            ><input type="radio" name="q12" value="b" /> git stage all</label
+          >
+          <label
+            ><input type="radio" name="q12" value="c" /> git commit -a</label
+          >
+          <label><input type="radio" name="q12" value="d" /> git push</label>
+        </fieldset>
+
+        <!-- Question 13 -->
+        <fieldset class="question">
+          <legend>13. Which CSS property is used to change text color?</legend>
+          <label
+            ><input type="radio" name="q13" value="a" required />
+            font-color</label
+          >
+          <label><input type="radio" name="q13" value="b" /> text-color</label>
+          <label><input type="radio" name="q13" value="c" /> color</label>
+          <label><input type="radio" name="q13" value="d" /> text-style</label>
+        </fieldset>
+
+        <!-- Question 14 -->
+        <fieldset class="question">
+          <legend>
+            14. What HTML attribute specifies an alternate text for an image?
+          </legend>
+          <label
+            ><input type="radio" name="q14" value="a" required /> title</label
+          >
+          <label><input type="radio" name="q14" value="b" /> alt</label>
+          <label><input type="radio" name="q14" value="c" /> text</label>
+          <label><input type="radio" name="q14" value="d" /> description</label>
+        </fieldset>
+
+        <!-- Question 15 -->
+        <fieldset class="question">
+          <legend>
+            15. Which JavaScript keyword declares a block-scoped variable?
+          </legend>
+          <label
+            ><input type="radio" name="q15" value="a" required /> var</label
+          >
+          <label><input type="radio" name="q15" value="b" /> let</label>
+          <label><input type="radio" name="q15" value="c" /> const</label>
+          <label
+            ><input type="radio" name="q15" value="d" /> Both b and c</label
+          >
+        </fieldset>
+
+        <!-- Question 16 -->
+        <fieldset class="question">
+          <legend>
+            16. What is the keyboard shortcut to open the Command Palette in VS
+            Code?
+          </legend>
+          <label
+            ><input type="radio" name="q16" value="a" required />
+            Ctrl+Shift+P</label
+          >
+          <label><input type="radio" name="q16" value="b" /> Ctrl+P</label>
+          <label><input type="radio" name="q16" value="c" /> Ctrl+K</label>
+          <label><input type="radio" name="q16" value="d" /> Ctrl+B</label>
+        </fieldset>
+
+        <!-- Question 17 -->
+        <fieldset class="question">
+          <legend>
+            17. In React with Vite, where is the entry point typically located?
+          </legend>
+          <label
+            ><input type="radio" name="q17" value="a" required />
+            src/index.js</label
+          >
+          <label
+            ><input type="radio" name="q17" value="b" /> src/main.jsx</label
+          >
+          <label
+            ><input type="radio" name="q17" value="c" />
+            public/index.html</label
+          >
+          <label><input type="radio" name="q17" value="d" /> app.jsx</label>
+        </fieldset>
+
+        <!-- Question 18 -->
+        <fieldset class="question">
+          <legend>18. What Git command creates a new branch?</legend>
+          <label
+            ><input type="radio" name="q18" value="a" required /> git branch
+            &lt;name&gt;</label
+          >
+          <label
+            ><input type="radio" name="q18" value="b" /> git new-branch
+            &lt;name&gt;</label
+          >
+          <label
+            ><input type="radio" name="q18" value="c" /> git create
+            &lt;name&gt;</label
+          >
+          <label
+            ><input type="radio" name="q18" value="d" /> git checkout
+            &lt;name&gt;</label
+          >
+        </fieldset>
+
+        <!-- Question 19 -->
+        <fieldset class="question">
+          <legend>
+            19. Which CSS property creates space between an element's border and
+            content?
+          </legend>
+          <label
+            ><input type="radio" name="q19" value="a" required /> margin</label
+          >
+          <label><input type="radio" name="q19" value="b" /> padding</label>
+          <label><input type="radio" name="q19" value="c" /> spacing</label>
+          <label
+            ><input type="radio" name="q19" value="d" /> border-spacing</label
+          >
+        </fieldset>
+
+        <!-- Question 20 -->
+        <fieldset class="question">
+          <legend>20. What HTML element defines a hyperlink?</legend>
+          <label
+            ><input type="radio" name="q20" value="a" required />
+            &lt;link&gt;</label
+          >
+          <label><input type="radio" name="q20" value="b" /> &lt;a&gt;</label>
+          <label
+            ><input type="radio" name="q20" value="c" /> &lt;href&gt;</label
+          >
+          <label><input type="radio" name="q20" value="d" /> &lt;url&gt;</label>
+        </fieldset>
+
+        <!-- Question 21 -->
+        <fieldset class="question">
+          <legend>21. What does JSON stand for?</legend>
+          <label
+            ><input type="radio" name="q21" value="a" required /> JavaScript
+            Object Notation</label
+          >
+          <label
+            ><input type="radio" name="q21" value="b" /> Java Standard Object
+            Notation</label
+          >
+          <label
+            ><input type="radio" name="q21" value="c" /> JavaScript Oriented
+            Notation</label
+          >
+          <label
+            ><input type="radio" name="q21" value="d" /> Java Syntax Object
+            Network</label
+          >
+        </fieldset>
+
+        <!-- Question 22 -->
+        <fieldset class="question">
+          <legend>22. In React, what hook is used for side effects?</legend>
+          <label
+            ><input type="radio" name="q22" value="a" required />
+            useState</label
+          >
+          <label><input type="radio" name="q22" value="b" /> useEffect</label>
+          <label><input type="radio" name="q22" value="c" /> useCallback</label>
+          <label><input type="radio" name="q22" value="d" /> useMemo</label>
+        </fieldset>
+
+        <!-- Question 23 -->
+        <fieldset class="question">
+          <legend>23. What does HTTP stand for?</legend>
+          <label
+            ><input type="radio" name="q23" value="a" required /> HyperText
+            Transfer Protocol</label
+          >
+          <label
+            ><input type="radio" name="q23" value="b" /> High Transfer Text
+            Protocol</label
+          >
+          <label
+            ><input type="radio" name="q23" value="c" /> HyperText Transmission
+            Process</label
+          >
+          <label
+            ><input type="radio" name="q23" value="d" /> Home Tool Transfer
+            Protocol</label
+          >
+        </fieldset>
+
+        <!-- Question 24 -->
+        <fieldset class="question">
+          <legend>
+            24. Which CSS unit is relative to the font-size of the root element?
+          </legend>
+          <label><input type="radio" name="q24" value="a" required /> em</label>
+          <label><input type="radio" name="q24" value="b" /> rem</label>
+          <label><input type="radio" name="q24" value="c" /> px</label>
+          <label><input type="radio" name="q24" value="d" /> vh</label>
+        </fieldset>
+
+        <!-- Question 25 -->
+        <fieldset class="question">
+          <legend>
+            25. What HTML element is used to define an unordered list?
+          </legend>
+          <label
+            ><input type="radio" name="q25" value="a" required />
+            &lt;ol&gt;</label
+          >
+          <label><input type="radio" name="q25" value="b" /> &lt;ul&gt;</label>
+          <label
+            ><input type="radio" name="q25" value="c" /> &lt;list&gt;</label
+          >
+          <label><input type="radio" name="q25" value="d" /> &lt;li&gt;</label>
+        </fieldset>
+
+        <!-- Question 26 -->
+        <fieldset class="question">
+          <legend>
+            26. Which JavaScript method converts a string to lowercase?
+          </legend>
+          <label
+            ><input type="radio" name="q26" value="a" required />
+            toLower()</label
+          >
+          <label
+            ><input type="radio" name="q26" value="b" /> toLowerCase()</label
+          >
+          <label><input type="radio" name="q26" value="c" /> lower()</label>
+          <label><input type="radio" name="q26" value="d" /> lowerCase()</label>
+        </fieldset>
+
+        <!-- Question 27 -->
+        <fieldset class="question">
+          <legend>
+            27. What command commits changes with a message in Git?
+          </legend>
+          <label
+            ><input type="radio" name="q27" value="a" required /> git commit -m
+            "message"</label
+          >
+          <label
+            ><input type="radio" name="q27" value="b" /> git save -m
+            "message"</label
+          >
+          <label
+            ><input type="radio" name="q27" value="c" /> git push -m
+            "message"</label
+          >
+          <label
+            ><input type="radio" name="q27" value="d" /> git message
+            "message"</label
+          >
+        </fieldset>
+
+        <!-- Question 28 -->
+        <fieldset class="question">
+          <legend>28. In React, what is JSX?</legend>
+          <label
+            ><input type="radio" name="q28" value="a" required /> A CSS
+            framework</label
+          >
+          <label
+            ><input type="radio" name="q28" value="b" /> JavaScript XML - syntax
+            extension for JavaScript</label
+          >
+          <label
+            ><input type="radio" name="q28" value="c" /> A database query
+            language</label
+          >
+          <label
+            ><input type="radio" name="q28" value="d" /> A build tool</label
+          >
+        </fieldset>
+
+        <!-- Question 29 -->
+        <fieldset class="question">
+          <legend>29. Which CSS property makes text bold?</legend>
+          <label
+            ><input type="radio" name="q29" value="a" required />
+            text-weight</label
+          >
+          <label><input type="radio" name="q29" value="b" /> font-weight</label>
+          <label><input type="radio" name="q29" value="c" /> text-style</label>
+          <label><input type="radio" name="q29" value="d" /> font-style</label>
+        </fieldset>
+
+        <!-- Question 30 -->
+        <fieldset class="question">
+          <legend>30. What HTML element creates a line break?</legend>
+          <label
+            ><input type="radio" name="q30" value="a" required />
+            &lt;break&gt;</label
+          >
+          <label><input type="radio" name="q30" value="b" /> &lt;br&gt;</label>
+          <label><input type="radio" name="q30" value="c" /> &lt;lb&gt;</label>
+          <label
+            ><input type="radio" name="q30" value="d" /> &lt;newline&gt;</label
+          >
+        </fieldset>
+
+        <!-- Question 31 -->
+        <fieldset class="question">
+          <legend>
+            31. What JavaScript operator checks both value and type equality?
+          </legend>
+          <label><input type="radio" name="q31" value="a" required /> ==</label>
+          <label><input type="radio" name="q31" value="b" /> ===</label>
+          <label><input type="radio" name="q31" value="c" /> =</label>
+          <label><input type="radio" name="q31" value="d" /> equals()</label>
+        </fieldset>
+
+        <!-- Question 32 -->
+        <fieldset class="question">
+          <legend>
+            32. What is Vite's primary advantage over Create React App?
+          </legend>
+          <label
+            ><input type="radio" name="q32" value="a" required /> Better
+            documentation</label
+          >
+          <label
+            ><input type="radio" name="q32" value="b" /> Faster development
+            server and build times</label
+          >
+          <label
+            ><input type="radio" name="q32" value="c" /> More plugins
+            available</label
+          >
+          <label
+            ><input type="radio" name="q32" value="d" /> Easier to
+            configure</label
+          >
+        </fieldset>
+
+        <!-- Question 33 -->
+        <fieldset class="question">
+          <legend>
+            33. Which Git command shows the current status of the repository?
+          </legend>
+          <label
+            ><input type="radio" name="q33" value="a" required /> git
+            state</label
+          >
+          <label><input type="radio" name="q33" value="b" /> git status</label>
+          <label><input type="radio" name="q33" value="c" /> git info</label>
+          <label><input type="radio" name="q33" value="d" /> git check</label>
+        </fieldset>
+
+        <!-- Question 34 -->
+        <fieldset class="question">
+          <legend>34. Which CSS property controls the text size?</legend>
+          <label
+            ><input type="radio" name="q34" value="a" required />
+            text-size</label
+          >
+          <label><input type="radio" name="q34" value="b" /> font-size</label>
+          <label><input type="radio" name="q34" value="c" /> text-style</label>
+          <label><input type="radio" name="q34" value="d" /> size</label>
+        </fieldset>
+
+        <!-- Question 35 -->
+        <fieldset class="question">
+          <legend>
+            35. What HTML attribute makes an input field required?
+          </legend>
+          <label
+            ><input type="radio" name="q35" value="a" required />
+            mandatory</label
+          >
+          <label><input type="radio" name="q35" value="b" /> required</label>
+          <label><input type="radio" name="q35" value="c" /> validate</label>
+          <label><input type="radio" name="q35" value="d" /> necessary</label>
+        </fieldset>
+
+        <!-- Question 36 -->
+        <fieldset class="question">
+          <legend>
+            36. Which JavaScript method removes the last element from an array?
+          </legend>
+          <label
+            ><input type="radio" name="q36" value="a" required />
+            remove()</label
+          >
+          <label><input type="radio" name="q36" value="b" /> pop()</label>
+          <label><input type="radio" name="q36" value="c" /> delete()</label>
+          <label
+            ><input type="radio" name="q36" value="d" /> removeLast()</label
+          >
+        </fieldset>
+
+        <!-- Question 37 -->
+        <fieldset class="question">
+          <legend>37. In React, what are components?</legend>
+          <label
+            ><input type="radio" name="q37" value="a" required /> CSS
+            files</label
+          >
+          <label
+            ><input type="radio" name="q37" value="b" /> Reusable pieces of
+            UI</label
+          >
+          <label
+            ><input type="radio" name="q37" value="c" /> Database tables</label
+          >
+          <label
+            ><input type="radio" name="q37" value="d" /> Server
+            configurations</label
+          >
+        </fieldset>
+
+        <!-- Question 38 -->
+        <fieldset class="question">
+          <legend>38. What does CSS stand for?</legend>
+          <label
+            ><input type="radio" name="q38" value="a" required /> Computer Style
+            Sheets</label
+          >
+          <label
+            ><input type="radio" name="q38" value="b" /> Cascading Style
+            Sheets</label
+          >
+          <label
+            ><input type="radio" name="q38" value="c" /> Creative Style
+            System</label
+          >
+          <label
+            ><input type="radio" name="q38" value="d" /> Colorful Style
+            Sheets</label
+          >
+        </fieldset>
+
+        <!-- Question 39 -->
+        <fieldset class="question">
+          <legend>39. What HTML element defines the document body?</legend>
+          <label
+            ><input type="radio" name="q39" value="a" required />
+            &lt;main&gt;</label
+          >
+          <label
+            ><input type="radio" name="q39" value="b" /> &lt;body&gt;</label
+          >
+          <label
+            ><input type="radio" name="q39" value="c" /> &lt;content&gt;</label
+          >
+          <label
+            ><input type="radio" name="q39" value="d" /> &lt;section&gt;</label
+          >
+        </fieldset>
+
+        <!-- Question 40 -->
+        <fieldset class="question">
+          <legend>40. What does the JavaScript "this" keyword refer to?</legend>
+          <label
+            ><input type="radio" name="q40" value="a" required /> The current
+            function</label
+          >
+          <label
+            ><input type="radio" name="q40" value="b" /> The object that owns
+            the code being executed</label
+          >
+          <label
+            ><input type="radio" name="q40" value="c" /> The window
+            object</label
+          >
+          <label
+            ><input type="radio" name="q40" value="d" /> The global scope</label
+          >
+        </fieldset>
+
+        <!-- Question 41 -->
+        <fieldset class="question">
+          <legend>
+            41. What command pushes commits to a remote repository in Git?
+          </legend>
+          <label
+            ><input type="radio" name="q41" value="a" required /> git
+            push</label
+          >
+          <label><input type="radio" name="q41" value="b" /> git send</label>
+          <label><input type="radio" name="q41" value="c" /> git upload</label>
+          <label
+            ><input type="radio" name="q41" value="d" /> git commit
+            --remote</label
+          >
+        </fieldset>
+
+        <!-- Question 42 -->
+        <fieldset class="question">
+          <legend>42. In React, what is the virtual DOM?</legend>
+          <label
+            ><input type="radio" name="q42" value="a" required /> A physical
+            server</label
+          >
+          <label
+            ><input type="radio" name="q42" value="b" /> A lightweight copy of
+            the actual DOM</label
+          >
+          <label
+            ><input type="radio" name="q42" value="c" /> A CSS framework</label
+          >
+          <label
+            ><input type="radio" name="q42" value="d" /> A testing tool</label
+          >
+        </fieldset>
+
+        <!-- Question 43 -->
+        <fieldset class="question">
+          <legend>43. Which CSS property creates flexible layouts?</legend>
+          <label
+            ><input type="radio" name="q43" value="a" required /> flex</label
+          >
+          <label
+            ><input type="radio" name="q43" value="b" /> display: flex</label
+          >
+          <label><input type="radio" name="q43" value="c" /> flexbox</label>
+          <label
+            ><input type="radio" name="q43" value="d" /> layout: flex</label
+          >
+        </fieldset>
+
+        <!-- Question 44 -->
+        <fieldset class="question">
+          <legend>44. What HTML element is used to embed JavaScript?</legend>
+          <label
+            ><input type="radio" name="q44" value="a" required />
+            &lt;javascript&gt;</label
+          >
+          <label
+            ><input type="radio" name="q44" value="b" /> &lt;script&gt;</label
+          >
+          <label><input type="radio" name="q44" value="c" /> &lt;js&gt;</label>
+          <label
+            ><input type="radio" name="q44" value="d" /> &lt;code&gt;</label
+          >
+        </fieldset>
+
+        <!-- Question 45 -->
+        <fieldset class="question">
+          <legend>45. Which JavaScript method finds an element by ID?</legend>
+          <label
+            ><input type="radio" name="q45" value="a" required />
+            findElementById()</label
+          >
+          <label
+            ><input type="radio" name="q45" value="b" /> getElementById()</label
+          >
+          <label
+            ><input type="radio" name="q45" value="c" /> getElement()</label
+          >
+          <label><input type="radio" name="q45" value="d" /> findById()</label>
+        </fieldset>
+
+        <!-- Question 46 -->
+        <fieldset class="question">
+          <legend>
+            46. What is the keyboard shortcut for multi-cursor editing in VS
+            Code?
+          </legend>
+          <label
+            ><input type="radio" name="q46" value="a" required />
+            Ctrl+Click</label
+          >
+          <label><input type="radio" name="q46" value="b" /> Alt+Click</label>
+          <label><input type="radio" name="q46" value="c" /> Shift+Click</label>
+          <label
+            ><input type="radio" name="q46" value="d" /> Ctrl+Alt+Click</label
+          >
+        </fieldset>
+
+        <!-- Question 47 -->
+        <fieldset class="question">
+          <legend>47. What does "npm install" do in a Node.js project?</legend>
+          <label
+            ><input type="radio" name="q47" value="a" required /> Creates a new
+            project</label
+          >
+          <label
+            ><input type="radio" name="q47" value="b" /> Installs dependencies
+            listed in package.json</label
+          >
+          <label
+            ><input type="radio" name="q47" value="c" /> Starts the
+            server</label
+          >
+          <label
+            ><input type="radio" name="q47" value="d" /> Builds the
+            project</label
+          >
+        </fieldset>
+
+        <!-- Question 48 -->
+        <fieldset class="question">
+          <legend>
+            48. What command downloads code and changes from a remote repository
+            in Git?
+          </legend>
+          <label
+            ><input type="radio" name="q48" value="a" required /> git
+            download</label
+          >
+          <label><input type="radio" name="q48" value="b" /> git pull</label>
+          <label><input type="radio" name="q48" value="c" /> git get</label>
+          <label><input type="radio" name="q48" value="d" /> git sync</label>
+        </fieldset>
+
+        <!-- Question 49 -->
+        <fieldset class="question">
+          <legend>
+            49. Which CSS property sets the space outside an element's border?
+          </legend>
+          <label
+            ><input type="radio" name="q49" value="a" required /> margin</label
+          >
+          <label><input type="radio" name="q49" value="b" /> padding</label>
+          <label><input type="radio" name="q49" value="c" /> spacing</label>
+          <label
+            ><input type="radio" name="q49" value="d" /> border-spacing</label
+          >
+        </fieldset>
+
+        <!-- Question 50 -->
+        <fieldset class="question">
+          <legend>50. What HTML element is used to create a paragraph?</legend>
+          <label
+            ><input type="radio" name="q50" value="a" required />
+            &lt;paragraph&gt;</label
+          >
+          <label><input type="radio" name="q50" value="b" /> &lt;p&gt;</label>
+          <label
+            ><input type="radio" name="q50" value="c" /> &lt;para&gt;</label
+          >
+          <label
+            ><input type="radio" name="q50" value="d" /> &lt;text&gt;</label
+          >
+        </fieldset>
+
+        <!-- Question 51 -->
+        <fieldset class="question">
+          <legend>
+            51. What JavaScript method converts JSON to an object?
+          </legend>
+          <label
+            ><input type="radio" name="q51" value="a" required />
+            JSON.parse()</label
+          >
+          <label
+            ><input type="radio" name="q51" value="b" /> JSON.stringify()</label
+          >
+          <label
+            ><input type="radio" name="q51" value="c" /> JSON.convert()</label
+          >
+          <label
+            ><input type="radio" name="q51" value="d" /> JSON.toObject()</label
+          >
+        </fieldset>
+
+        <!-- Question 52 -->
+        <fieldset class="question">
+          <legend>
+            52. In React with Vite, what file configures the build process?
+          </legend>
+          <label
+            ><input type="radio" name="q52" value="a" required />
+            webpack.config.js</label
+          >
+          <label
+            ><input type="radio" name="q52" value="b" /> vite.config.js</label
+          >
+          <label
+            ><input type="radio" name="q52" value="c" /> build.config.js</label
+          >
+          <label
+            ><input type="radio" name="q52" value="d" /> react.config.js</label
+          >
+        </fieldset>
+
+        <!-- Question 53 -->
+        <fieldset class="question">
+          <legend>53. What command clones a repository from GitHub?</legend>
+          <label
+            ><input type="radio" name="q53" value="a" required /> git copy
+            &lt;url&gt;</label
+          >
+          <label
+            ><input type="radio" name="q53" value="b" /> git clone
+            &lt;url&gt;</label
+          >
+          <label
+            ><input type="radio" name="q53" value="c" /> git download
+            &lt;url&gt;</label
+          >
+          <label
+            ><input type="radio" name="q53" value="d" /> git get
+            &lt;url&gt;</label
+          >
+        </fieldset>
+
+        <!-- Question 54 -->
+        <fieldset class="question">
+          <legend>54. Which CSS property centers text horizontally?</legend>
+          <label
+            ><input type="radio" name="q54" value="a" required /> align:
+            center</label
+          >
+          <label
+            ><input type="radio" name="q54" value="b" /> text-align:
+            center</label
+          >
+          <label
+            ><input type="radio" name="q54" value="c" /> horizontal-align:
+            center</label
+          >
+          <label
+            ><input type="radio" name="q54" value="d" /> center: true</label
+          >
+        </fieldset>
+
+        <!-- Question 55 -->
+        <fieldset class="question">
+          <legend>55. What HTML element creates a button?</legend>
+          <label
+            ><input type="radio" name="q55" value="a" required />
+            &lt;btn&gt;</label
+          >
+          <label
+            ><input type="radio" name="q55" value="b" /> &lt;button&gt;</label
+          >
+          <label
+            ><input type="radio" name="q55" value="c" /> &lt;input
+            type="btn"&gt;</label
+          >
+          <label
+            ><input type="radio" name="q55" value="d" /> &lt;click&gt;</label
+          >
+        </fieldset>
+
+        <!-- Question 56 -->
+        <fieldset class="question">
+          <legend>
+            56. Which JavaScript method iterates over array elements?
+          </legend>
+          <label
+            ><input type="radio" name="q56" value="a" required /> loop()</label
+          >
+          <label><input type="radio" name="q56" value="b" /> forEach()</label>
+          <label><input type="radio" name="q56" value="c" /> iterate()</label>
+          <label><input type="radio" name="q56" value="d" /> each()</label>
+        </fieldset>
+
+        <!-- Question 57 -->
+        <fieldset class="question">
+          <legend>57. In React, what is state?</legend>
+          <label
+            ><input type="radio" name="q57" value="a" required /> Static data
+            that never changes</label
+          >
+          <label
+            ><input type="radio" name="q57" value="b" /> Data managed within a
+            component that can change</label
+          >
+          <label
+            ><input type="radio" name="q57" value="c" /> CSS properties</label
+          >
+          <label
+            ><input type="radio" name="q57" value="d" /> Server-side data</label
+          >
+        </fieldset>
+
+        <!-- Question 58 -->
+        <fieldset class="question">
+          <legend>
+            58. Which CSS selector selects elements by class name?
+          </legend>
+          <label
+            ><input type="radio" name="q58" value="a" required />
+            #classname</label
+          >
+          <label><input type="radio" name="q58" value="b" /> .classname</label>
+          <label><input type="radio" name="q58" value="c" /> classname</label>
+          <label><input type="radio" name="q58" value="d" /> *classname</label>
+        </fieldset>
+
+        <!-- Question 59 -->
+        <fieldset class="question">
+          <legend>
+            59. What HTML element defines metadata about the document?
+          </legend>
+          <label
+            ><input type="radio" name="q59" value="a" required />
+            &lt;meta&gt;</label
+          >
+          <label
+            ><input type="radio" name="q59" value="b" /> &lt;metadata&gt;</label
+          >
+          <label
+            ><input type="radio" name="q59" value="c" /> &lt;info&gt;</label
+          >
+          <label
+            ><input type="radio" name="q59" value="d" /> &lt;data&gt;</label
+          >
+        </fieldset>
+
+        <!-- Question 60 -->
+        <fieldset class="question">
+          <legend>60. What does the JavaScript "async" keyword do?</legend>
+          <label
+            ><input type="radio" name="q60" value="a" required /> Makes code run
+            faster</label
+          >
+          <label
+            ><input type="radio" name="q60" value="b" /> Declares an
+            asynchronous function that returns a Promise</label
+          >
+          <label
+            ><input type="radio" name="q60" value="c" /> Stops code
+            execution</label
+          >
+          <label
+            ><input type="radio" name="q60" value="d" /> Creates a loop</label
+          >
+        </fieldset>
+
+        <!-- Question 61 -->
+        <fieldset class="question">
+          <legend>61. What does "git merge" do?</legend>
+          <label
+            ><input type="radio" name="q61" value="a" required /> Deletes a
+            branch</label
+          >
+          <label
+            ><input type="radio" name="q61" value="b" /> Combines changes from
+            different branches</label
+          >
+          <label
+            ><input type="radio" name="q61" value="c" /> Creates a new
+            branch</label
+          >
+          <label
+            ><input type="radio" name="q61" value="d" /> Pushes to remote</label
+          >
+        </fieldset>
+
+        <!-- Question 62 -->
+        <fieldset class="question">
+          <legend>62. In React, what is a key prop used for?</legend>
+          <label
+            ><input type="radio" name="q62" value="a" required /> Styling
+            components</label
+          >
+          <label
+            ><input type="radio" name="q62" value="b" /> Helping React identify
+            which items have changed in a list</label
+          >
+          <label
+            ><input type="radio" name="q62" value="c" /> Storing
+            passwords</label
+          >
+          <label
+            ><input type="radio" name="q62" value="d" /> Routing between
+            pages</label
+          >
+        </fieldset>
+
+        <!-- Question 63 -->
+        <fieldset class="question">
+          <legend>63. Which CSS property hides an element?</legend>
+          <label
+            ><input type="radio" name="q63" value="a" required /> hide:
+            true</label
+          >
+          <label
+            ><input type="radio" name="q63" value="b" /> display: none</label
+          >
+          <label
+            ><input type="radio" name="q63" value="c" /> visible: false</label
+          >
+          <label><input type="radio" name="q63" value="d" /> show: none</label>
+        </fieldset>
+
+        <!-- Question 64 -->
+        <fieldset class="question">
+          <legend>64. What HTML element defines a division or section?</legend>
+          <label
+            ><input type="radio" name="q64" value="a" required />
+            &lt;section&gt;</label
+          >
+          <label><input type="radio" name="q64" value="b" /> &lt;div&gt;</label>
+          <label
+            ><input type="radio" name="q64" value="c" />
+            &lt;container&gt;</label
+          >
+          <label
+            ><input type="radio" name="q64" value="d" /> &lt;block&gt;</label
+          >
+        </fieldset>
+
+        <!-- Question 65 -->
+        <fieldset class="question">
+          <legend>65. Which JavaScript method filters array elements?</legend>
+          <label
+            ><input type="radio" name="q65" value="a" required />
+            select()</label
+          >
+          <label><input type="radio" name="q65" value="b" /> filter()</label>
+          <label><input type="radio" name="q65" value="c" /> find()</label>
+          <label><input type="radio" name="q65" value="d" /> search()</label>
+        </fieldset>
+
+        <!-- Question 66 -->
+        <fieldset class="question">
+          <legend>66. What is React Router used for?</legend>
+          <label
+            ><input type="radio" name="q66" value="a" required /> State
+            management</label
+          >
+          <label
+            ><input type="radio" name="q66" value="b" /> Navigation between
+            pages in a React application</label
+          >
+          <label><input type="radio" name="q66" value="c" /> API calls</label>
+          <label><input type="radio" name="q66" value="d" /> CSS styling</label>
+        </fieldset>
+
+        <!-- Question 67 -->
+        <fieldset class="question">
+          <legend>
+            67. What command switches to a different branch in Git?
+          </legend>
+          <label
+            ><input type="radio" name="q67" value="a" required /> git branch
+            &lt;branchname&gt;</label
+          >
+          <label
+            ><input type="radio" name="q67" value="b" /> git change
+            &lt;branch&gt;</label
+          >
+          <label
+            ><input type="radio" name="q67" value="c" /> git move
+            &lt;branch&gt;</label
+          >
+          <label
+            ><input type="radio" name="q67" value="d" /> git goto
+            &lt;branch&gt;</label
+          >
+        </fieldset>
+
+        <!-- Question 68 -->
+        <fieldset class="question">
+          <legend>68. Which CSS property creates rounded corners?</legend>
+          <label
+            ><input type="radio" name="q68" value="a" required />
+            corner-radius</label
+          >
+          <label
+            ><input type="radio" name="q68" value="b" /> border-radius</label
+          >
+          <label
+            ><input type="radio" name="q68" value="c" /> round-corner</label
+          >
+          <label
+            ><input type="radio" name="q68" value="d" /> border-round</label
+          >
+        </fieldset>
+
+        <!-- Question 69 -->
+        <fieldset class="question">
+          <legend>69. What HTML element is used for inline styling?</legend>
+          <label
+            ><input type="radio" name="q69" value="a" required />
+            &lt;css&gt;</label
+          >
+          <label
+            ><input type="radio" name="q69" value="b" /> style attribute</label
+          >
+          <label
+            ><input type="radio" name="q69" value="c" /> &lt;inline&gt;</label
+          >
+          <label
+            ><input type="radio" name="q69" value="d" /> &lt;styling&gt;</label
+          >
+        </fieldset>
+
+        <!-- Question 70 -->
+        <fieldset class="question">
+          <legend>
+            70. What JavaScript method converts an object to JSON?
+          </legend>
+          <label
+            ><input type="radio" name="q70" value="a" required />
+            JSON.parse()</label
+          >
+          <label
+            ><input type="radio" name="q70" value="b" /> JSON.stringify()</label
+          >
+          <label
+            ><input type="radio" name="q70" value="c" /> JSON.convert()</label
+          >
+          <label
+            ><input type="radio" name="q70" value="d" /> JSON.toString()</label
+          >
+        </fieldset>
+
+        <!-- Question 71 -->
+        <fieldset class="question">
+          <legend>
+            71. In Vite, what command builds the project for production?
+          </legend>
+          <label
+            ><input type="radio" name="q71" value="a" required /> npm run
+            build</label
+          >
+          <label
+            ><input type="radio" name="q71" value="b" /> npm run
+            production</label
+          >
+          <label
+            ><input type="radio" name="q71" value="c" /> npm run compile</label
+          >
+          <label><input type="radio" name="q71" value="d" /> npm build</label>
+        </fieldset>
+
+        <!-- Question 72 -->
+        <fieldset class="question">
+          <legend>72. What is a GitHub pull request?</legend>
+          <label
+            ><input type="radio" name="q72" value="a" required /> Downloading
+            code from GitHub</label
+          >
+          <label
+            ><input type="radio" name="q72" value="b" /> A request to merge
+            changes into another branch</label
+          >
+          <label
+            ><input type="radio" name="q72" value="c" /> Deleting a
+            repository</label
+          >
+          <label
+            ><input type="radio" name="q72" value="d" /> Creating a new
+            branch</label
+          >
+        </fieldset>
+
+        <!-- Question 73 -->
+        <fieldset class="question">
+          <legend>73. Which CSS property changes the background color?</legend>
+          <label
+            ><input type="radio" name="q73" value="a" required /> color</label
+          >
+          <label
+            ><input type="radio" name="q73" value="b" /> background-color</label
+          >
+          <label><input type="radio" name="q73" value="c" /> bg-color</label>
+          <label><input type="radio" name="q73" value="d" /> back-color</label>
+        </fieldset>
+
+        <!-- Question 74 -->
+        <fieldset class="question">
+          <legend>74. What HTML element creates an input field?</legend>
+          <label
+            ><input type="radio" name="q74" value="a" required />
+            &lt;textbox&gt;</label
+          >
+          <label
+            ><input type="radio" name="q74" value="b" /> &lt;input&gt;</label
+          >
+          <label
+            ><input type="radio" name="q74" value="c" /> &lt;field&gt;</label
+          >
+          <label
+            ><input type="radio" name="q74" value="d" /> &lt;text&gt;</label
+          >
+        </fieldset>
+
+        <!-- Question 75 -->
+        <fieldset class="question">
+          <legend>
+            75. Which JavaScript method adds elements to the beginning of an
+            array?
+          </legend>
+          <label
+            ><input type="radio" name="q75" value="a" required /> push()</label
+          >
+          <label><input type="radio" name="q75" value="b" /> unshift()</label>
+          <label><input type="radio" name="q75" value="c" /> addFirst()</label>
+          <label><input type="radio" name="q75" value="d" /> prepend()</label>
+        </fieldset>
+
+        <!-- Question 76 -->
+        <fieldset class="question">
+          <legend>76. What are React hooks?</legend>
+          <label
+            ><input type="radio" name="q76" value="a" required /> CSS
+            classes</label
+          >
+          <label
+            ><input type="radio" name="q76" value="b" /> Functions that let you
+            use state and other React features in function components</label
+          >
+          <label
+            ><input type="radio" name="q76" value="c" /> HTML elements</label
+          >
+          <label
+            ><input type="radio" name="q76" value="d" /> Database
+            connections</label
+          >
+        </fieldset>
+
+        <!-- Question 77 -->
+        <fieldset class="question">
+          <legend>77. Which CSS property sets the width of an element?</legend>
+          <label
+            ><input type="radio" name="q77" value="a" required /> size</label
+          >
+          <label><input type="radio" name="q77" value="b" /> width</label>
+          <label><input type="radio" name="q77" value="c" /> w</label>
+          <label
+            ><input type="radio" name="q77" value="d" /> element-width</label
+          >
+        </fieldset>
+
+        <!-- Question 78 -->
+        <fieldset class="question">
+          <legend>78. What HTML element defines a form?</legend>
+          <label
+            ><input type="radio" name="q78" value="a" required />
+            &lt;input&gt;</label
+          >
+          <label
+            ><input type="radio" name="q78" value="b" /> &lt;form&gt;</label
+          >
+          <label
+            ><input type="radio" name="q78" value="c" /> &lt;formdata&gt;</label
+          >
+          <label
+            ><input type="radio" name="q78" value="d" /> &lt;submit&gt;</label
+          >
+        </fieldset>
+
+        <!-- Question 79 -->
+        <fieldset class="question">
+          <legend>79. What does the JavaScript "await" keyword do?</legend>
+          <label
+            ><input type="radio" name="q79" value="a" required /> Stops the
+            program</label
+          >
+          <label
+            ><input type="radio" name="q79" value="b" /> Waits for a Promise to
+            resolve</label
+          >
+          <label
+            ><input type="radio" name="q79" value="c" /> Creates a delay</label
+          >
+          <label
+            ><input type="radio" name="q79" value="d" /> Starts a timer</label
+          >
+        </fieldset>
+
+        <!-- Question 80 -->
+        <fieldset class="question">
+          <legend>
+            80. What command is used to save changes with a message in Git?
+          </legend>
+          <label
+            ><input type="radio" name="q80" value="a" required /> git
+            save</label
+          >
+          <label><input type="radio" name="q80" value="b" /> git commit</label>
+          <label><input type="radio" name="q80" value="c" /> git store</label>
+          <label><input type="radio" name="q80" value="d" /> git record</label>
+        </fieldset>
+
+        <!-- Question 81 -->
+        <fieldset class="question">
+          <legend>
+            81. In React, what file extension is commonly used for component
+            files?
+          </legend>
+          <label
+            ><input type="radio" name="q81" value="a" required /> .react</label
+          >
+          <label><input type="radio" name="q81" value="b" /> .jsx or .js</label>
+          <label><input type="radio" name="q81" value="c" /> .component</label>
+          <label><input type="radio" name="q81" value="d" /> .html</label>
+        </fieldset>
+
+        <!-- Question 82 -->
+        <fieldset class="question">
+          <legend>82. Which CSS property controls element opacity?</legend>
+          <label
+            ><input type="radio" name="q82" value="a" required />
+            transparency</label
+          >
+          <label><input type="radio" name="q82" value="b" /> opacity</label>
+          <label><input type="radio" name="q82" value="c" /> alpha</label>
+          <label><input type="radio" name="q82" value="d" /> visibility</label>
+        </fieldset>
+
+        <!-- Question 83 -->
+        <fieldset class="question">
+          <legend>83. What HTML element creates a dropdown list?</legend>
+          <label
+            ><input type="radio" name="q83" value="a" required />
+            &lt;dropdown&gt;</label
+          >
+          <label
+            ><input type="radio" name="q83" value="b" /> &lt;select&gt;</label
+          >
+          <label
+            ><input type="radio" name="q83" value="c" /> &lt;list&gt;</label
+          >
+          <label
+            ><input type="radio" name="q83" value="d" /> &lt;options&gt;</label
+          >
+        </fieldset>
+
+        <!-- Question 84 -->
+        <fieldset class="question">
+          <legend>
+            84. Which JavaScript method transforms each element in an array?
+          </legend>
+          <label
+            ><input type="radio" name="q84" value="a" required />
+            transform()</label
+          >
+          <label><input type="radio" name="q84" value="b" /> map()</label>
+          <label><input type="radio" name="q84" value="c" /> change()</label>
+          <label><input type="radio" name="q84" value="d" /> convert()</label>
+        </fieldset>
+
+        <!-- Question 85 -->
+        <fieldset class="question">
+          <legend>85. What command creates a new Vite project?</legend>
+          <label
+            ><input type="radio" name="q85" value="a" required /> vite
+            new</label
+          >
+          <label
+            ><input type="radio" name="q85" value="b" /> npm create
+            vite@latest</label
+          >
+          <label><input type="radio" name="q85" value="c" /> vite init</label>
+          <label
+            ><input type="radio" name="q85" value="d" /> npm install vite</label
+          >
+        </fieldset>
+
+        <!-- Question 86 -->
+        <fieldset class="question">
+          <legend>86. What is a GitHub fork?</legend>
+          <label
+            ><input type="radio" name="q86" value="a" required /> Deleting a
+            repository</label
+          >
+          <label
+            ><input type="radio" name="q86" value="b" /> A copy of a repository
+            in your GitHub account</label
+          >
+          <label><input type="radio" name="q86" value="c" /> A branch</label>
+          <label><input type="radio" name="q86" value="d" /> A commit</label>
+        </fieldset>
+
+        <!-- Question 87 -->
+        <fieldset class="question">
+          <legend>87. Which CSS property creates a grid layout?</legend>
+          <label
+            ><input type="radio" name="q87" value="a" required /> layout:
+            grid</label
+          >
+          <label
+            ><input type="radio" name="q87" value="b" /> display: grid</label
+          >
+          <label><input type="radio" name="q87" value="c" /> grid: true</label>
+          <label><input type="radio" name="q87" value="d" /> grid-layout</label>
+        </fieldset>
+
+        <!-- Question 88 -->
+        <fieldset class="question">
+          <legend>
+            88. What HTML attribute specifies the character encoding?
+          </legend>
+          <label
+            ><input type="radio" name="q88" value="a" required />
+            encoding</label
+          >
+          <label><input type="radio" name="q88" value="b" /> charset</label>
+          <label
+            ><input type="radio" name="q88" value="c" /> character-set</label
+          >
+          <label><input type="radio" name="q88" value="d" /> encode</label>
+        </fieldset>
+
+        <!-- Question 89 -->
+        <fieldset class="question">
+          <legend>
+            89. What JavaScript feature allows default parameter values?
+          </legend>
+          <label
+            ><input type="radio" name="q89" value="a" required /> Default
+            parameters in ES5</label
+          >
+          <label
+            ><input type="radio" name="q89" value="b" /> Default parameters in
+            ES6+</label
+          >
+          <label
+            ><input type="radio" name="q89" value="c" /> Variable
+            initialization</label
+          >
+          <label
+            ><input type="radio" name="q89" value="d" /> Type coercion</label
+          >
+        </fieldset>
+
+        <!-- Question 90 -->
+        <fieldset class="question">
+          <legend>90. What does ".gitignore" file do?</legend>
+          <label
+            ><input type="radio" name="q90" value="a" required /> Deletes
+            files</label
+          >
+          <label
+            ><input type="radio" name="q90" value="b" /> Specifies files Git
+            should ignore</label
+          >
+          <label
+            ><input type="radio" name="q90" value="c" /> Stores passwords</label
+          >
+          <label
+            ><input type="radio" name="q90" value="d" /> Configures Git
+            settings</label
+          >
+        </fieldset>
+
+        <!-- Question 91 -->
+        <fieldset class="question">
+          <legend>91. In React, what is prop drilling?</legend>
+          <label
+            ><input type="radio" name="q91" value="a" required /> A build
+            tool</label
+          >
+          <label
+            ><input type="radio" name="q91" value="b" /> Passing props through
+            multiple component layers</label
+          >
+          <label
+            ><input type="radio" name="q91" value="c" /> A testing method</label
+          >
+          <label
+            ><input type="radio" name="q91" value="d" /> A CSS technique</label
+          >
+        </fieldset>
+
+        <!-- Question 92 -->
+        <fieldset class="question">
+          <legend>92. Which CSS property adds shadow to text?</legend>
+          <label
+            ><input type="radio" name="q92" value="a" required /> shadow</label
+          >
+          <label><input type="radio" name="q92" value="b" /> text-shadow</label>
+          <label><input type="radio" name="q92" value="c" /> font-shadow</label>
+          <label
+            ><input type="radio" name="q92" value="d" /> text-outline</label
+          >
+        </fieldset>
+
+        <!-- Question 93 -->
+        <fieldset class="question">
+          <legend>93. What HTML element defines navigation links?</legend>
+          <label
+            ><input type="radio" name="q93" value="a" required />
+            &lt;navigation&gt;</label
+          >
+          <label><input type="radio" name="q93" value="b" /> &lt;nav&gt;</label>
+          <label
+            ><input type="radio" name="q93" value="c" /> &lt;menu&gt;</label
+          >
+          <label
+            ><input type="radio" name="q93" value="d" /> &lt;links&gt;</label
+          >
+        </fieldset>
+
+        <!-- Question 94 -->
+        <fieldset class="question">
+          <legend>
+            94. Which JavaScript method checks if an array includes a value?
+          </legend>
+          <label
+            ><input type="radio" name="q94" value="a" required />
+            contains()</label
+          >
+          <label><input type="radio" name="q94" value="b" /> includes()</label>
+          <label><input type="radio" name="q94" value="c" /> has()</label>
+          <label><input type="radio" name="q94" value="d" /> exists()</label>
+        </fieldset>
+
+        <!-- Question 95 -->
+        <fieldset class="question">
+          <legend>95. What does npm stand for?</legend>
+          <label
+            ><input type="radio" name="q95" value="a" required /> New Package
+            Manager</label
+          >
+          <label
+            ><input type="radio" name="q95" value="b" /> Node Package
+            Manager</label
+          >
+          <label
+            ><input type="radio" name="q95" value="c" /> Network Protocol
+            Module</label
+          >
+          <label
+            ><input type="radio" name="q95" value="d" /> Node Program
+            Manager</label
+          >
+        </fieldset>
+
+        <!-- Question 96 -->
+        <fieldset class="question">
+          <legend>
+            96. What command undoes the last commit in Git (keeping changes)?
+          </legend>
+          <label
+            ><input type="radio" name="q96" value="a" required /> git
+            undo</label
+          >
+          <label
+            ><input type="radio" name="q96" value="b" /> git reset --soft
+            HEAD~1</label
+          >
+          <label><input type="radio" name="q96" value="c" /> git revert</label>
+          <label
+            ><input type="radio" name="q96" value="d" /> git rollback</label
+          >
+        </fieldset>
+
+        <!-- Question 97 -->
+        <fieldset class="question">
+          <legend>97. Which CSS property creates transitions?</legend>
+          <label
+            ><input type="radio" name="q97" value="a" required /> animate</label
+          >
+          <label><input type="radio" name="q97" value="b" /> transition</label>
+          <label><input type="radio" name="q97" value="c" /> transform</label>
+          <label><input type="radio" name="q97" value="d" /> change</label>
+        </fieldset>
+
+        <!-- Question 98 -->
+        <fieldset class="question">
+          <legend>98. What HTML element defines emphasized text?</legend>
+          <label
+            ><input type="radio" name="q98" value="a" required />
+            &lt;italic&gt;</label
+          >
+          <label><input type="radio" name="q98" value="b" /> &lt;em&gt;</label>
+          <label
+            ><input type="radio" name="q98" value="c" /> &lt;emphasis&gt;</label
+          >
+          <label
+            ><input type="radio" name="q98" value="d" />
+            &lt;highlight&gt;</label
+          >
+        </fieldset>
+
+        <!-- Question 99 -->
+        <fieldset class="question">
+          <legend>
+            99. What JavaScript method removes the first element from an array?
+          </legend>
+          <label
+            ><input type="radio" name="q99" value="a" required />
+            removeFirst()</label
+          >
+          <label><input type="radio" name="q99" value="b" /> shift()</label>
+          <label><input type="radio" name="q99" value="c" /> pop()</label>
+          <label><input type="radio" name="q99" value="d" /> delete()</label>
+        </fieldset>
+
+        <!-- Question 100 -->
+        <fieldset class="question">
+          <legend>
+            100. In React, what is the correct way to update state?
+          </legend>
+          <label
+            ><input type="radio" name="q100" value="a" required /> Directly
+            modify state variable</label
+          >
+          <label
+            ><input type="radio" name="q100" value="b" /> Use the setState
+            function</label
+          >
+          <label
+            ><input type="radio" name="q100" value="c" /> Reassign the state
+            variable</label
+          >
+          <label
+            ><input type="radio" name="q100" value="d" /> Use a global
+            variable</label
+          >
+        </fieldset>
+
+        <button type="submit" id="submitBtn" disabled>Submit Assessment</button>
+      </form>
+
+      <div id="successMessage" class="success-message">
+        <h2>🎉 Assessment Submitted Successfully!</h2>
+        <p>
+          Thank you for completing the assessment. Your answers have been
+          recorded.
+        </p>
+      </div>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
